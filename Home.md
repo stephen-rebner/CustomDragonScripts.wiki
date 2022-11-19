@@ -1,5 +1,5 @@
 The tables below details all of the custom commands made available in this repository.
-
+[MouseCommands](https://github.com/stephen-rebner/CustomDragonScripts/wiki/Mouse-Commands)
 <table>
     <thead>
         <tr>
